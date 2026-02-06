@@ -1,0 +1,7 @@
+# TanStack Start
+**/build
+**/public
+routeTree.gen.ts
+
+# Drizzle migrations
+src/postgres/migrations
