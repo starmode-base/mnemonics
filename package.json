@@ -1,5 +1,5 @@
 {
-  "name": "template-tanstack-start",
+  "name": "mnemonics",
   "private": true,
   "sideEffects": false,
   "type": "module",
@@ -24,7 +24,8 @@
     "db:pull": "drizzle-kit pull",
     "db:check": "drizzle-kit check",
     "db:up": "drizzle-kit up",
-    "db:studio": "drizzle-kit studio"
+    "db:studio": "drizzle-kit studio",
+    "watch": "bun tsc --watch"
   },
   "dependencies": {
     "@clerk/tanstack-react-start": "^0.27.9",
