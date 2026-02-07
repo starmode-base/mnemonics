@@ -37,9 +37,6 @@ function Home() {
           </SignOutButton>
         </div>
       </div>
-      <div className="my-6 text-center text-lg font-semibold text-slate-700">
-        Welcome to the app!
-      </div>
       <div className="flex flex-1 items-center justify-center">
         <Splash />
       </div>
